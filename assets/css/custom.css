@@ -11,6 +11,7 @@
   --link:       #2b6ea8;
   --link-hover: #1a4c78;
   --accent:     #b8892b;
+  --rule-red:   #b7332a;
   --card:       #fffdf8;
   --shadow:     #ece5d6;
 }
@@ -25,6 +26,7 @@
     --link:       #7ab3e0;
     --link-hover: #a8cdec;
     --accent:     #d3a64a;
+    --rule-red:   #e2695e;
     --card:       #1e1c19;
     --shadow:     #100f0e;
   }
@@ -68,11 +70,14 @@ a:focus-visible {
 
 /* --- masthead --------------------------------------------------------- */
 
+/* The rule sits under the name itself, with the transliterations below it. */
 header h1 {
   font-size: 32px;
   line-height: 1.15;
-  margin: 0 0 6px;
   letter-spacing: -0.01em;
+  margin: 0 0 0.35em;
+  padding-bottom: 0.25em;
+  border-bottom: 2px solid var(--rule-red);
 }
 
 header h1 a,
@@ -82,17 +87,24 @@ header h1 a:hover {
 }
 
 header h2 {
-  font-size: 15px;
+  font-size: 16px;
+  font-style: italic;
   line-height: 1.5;
   color: var(--ink-soft);
-  margin: 0 0 18px;
-  padding-bottom: 16px;
-  border-bottom: 2px solid var(--accent);
+  margin: 0 0 22px;
+}
+
+/* The theme pins this column with position:fixed, which is fine for a name
+   and a portrait but not for a column that now runs past the fold. Let it
+   scroll with the page instead. */
+header {
+  position: static;
 }
 
 /* Portrait: a snapshot pinned to the page, not a UI avatar. Sits very
-   slightly off-square on purpose. */
-header img {
+   slightly off-square on purpose. The child selector keeps this off the
+   plaque photo below it. */
+header > img {
   display: block;
   width: 100%;
   max-width: 270px;
@@ -151,33 +163,35 @@ hr {
   color: var(--ink-soft);
 }
 
-/* --- figure ----------------------------------------------------------- */
+/* --- plaque photo, under the portrait in the left column --------------- */
 
-figure {
-  margin: 32px 0 0;
+header figure {
+  width: 100%;
+  max-width: 270px;
+  margin: 22px 0 0;
 }
 
-figure a {
+header figure a {
   display: block;
-  padding: 7px;
+  padding: 6px;
   background: var(--card);
   border: 1px solid var(--rule);
-  box-shadow: 4px 5px 0 var(--shadow);
-  transform: rotate(0.4deg);
+  box-shadow: 3px 4px 0 var(--shadow);
+  transform: rotate(0.5deg);
 }
 
-figure a:hover { border-bottom-color: var(--rule); }
+header figure a:hover { border-bottom-color: var(--rule); }
 
-figure img {
+header figure img {
   display: block;
   width: 100%;
   height: auto;
 }
 
-figcaption {
-  margin-top: 14px;
-  font-size: 13px;
-  line-height: 1.5;
+header figcaption {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.45;
   color: var(--ink-soft);
 }
 
@@ -329,31 +343,48 @@ table.anni td:last-child {
     border-color: var(--rule);
   }
 
-  /* The theme reserves room here for a downloads box we do not have. */
+  /* Single column: the two photos sit side by side under the name rather
+     than stacking, so the text is not pushed below the fold. The theme also
+     reserves room on the right here for a downloads box we do not have. */
   header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    column-gap: 20px;
     padding-right: 0;
   }
-}
 
-@media print, screen and (max-width: 720px) {
-  header img {
-    width: 150px;
+  header h1,
+  header h2 {
+    flex: 0 0 100%;
+  }
+
+  header > img {
+    flex: 0 0 auto;
+    width: 140px;
+  }
+
+  header figure {
+    flex: 1 1 90px;
+    max-width: 260px;
+    margin-top: 0;
   }
 }
 
 @media print, screen and (max-width: 480px) {
   body { padding: 22px; }
   header h1 { font-size: 26px; }
+  header > img { width: 110px; }
   .page-title { font-size: 22px; }
 
   table.anni { font-size: 13px; }
   table.anni th, table.anni td { padding-right: 8px; }
   .anni-form { padding: 12px; }
-  figure a, header img { transform: none; }
+  header figure a, header > img { transform: none; }
 }
 
 @media print {
   body { background: #fff; color: #000; }
   a { border-bottom: none; }
-  figure a { box-shadow: none; transform: none; }
+  header figure a { box-shadow: none; transform: none; }
 }

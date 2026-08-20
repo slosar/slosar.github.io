@@ -25,6 +25,20 @@
         {% if site.logo %}
           <img src="{{ site.logo | relative_url }}" alt="Portrait of Anže Slosar" width="600" height="691">
         {% endif %}
+
+        {% if page.plaque %}
+        <figure>
+          <a href="{{ "/assets/img/1000003046.jpg" | relative_url }}">
+            <img src="{{ "/assets/img/lusee-plaque.jpg" | relative_url }}"
+                 alt="Gold team plaque bolted to the LuSEE-Night flight instrument, listing the names of the people who built it"
+                 width="1400" height="1054" loading="lazy">
+          </a>
+          <figcaption>
+            The team plaque on the LuSEE-Night flight instrument. Click it
+            to read the names.
+          </figcaption>
+        </figure>
+        {% endif %}
       </header>
 
       <section>

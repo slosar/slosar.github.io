@@ -1,5 +1,6 @@
 ---
 layout: default
+plaque: true
 ---
 
 I lead my futile existence as a scientist and a bureaucrat. As a scientist, I work on data and theory related to surveys of the large scale structure of the universe. I am currently the Science Lead for the [LuSEE-Night](https://www.eurekalert.org/news-releases/982134) experiment, a NASA-DOE collaboration to send a radio telescope pathfinder to the far side of the Moon. The instrument is expected to fly on Firefly's [Blue Ghost 2](https://fireflyspace.com/missions/blue-ghost-mission-2/) mission, currently scheduled to launch no earlier than late 2026. On the more mainstream side, I am also involved in the [LSST DESC](https://lsstdesc.org/). As a bureaucrat, I am the group leader of the Cosmology and Astrophysics Group at the [Brookhaven National Laboratory](https://www.cosmo.bnl.gov/), a [Department of Energy laboratory](https://www.energy.gov/). Before coming here, I was working at [Berkeley](https://bccp.lbl.gov/), [Oxford](https://www.physics.ox.ac.uk/research/subdepartment/astrophysics), [Ljubljana](https://www.fmf.uni-lj.si/en/) and [Cambridge](https://www.mrao.cam.ac.uk/).
@@ -31,16 +32,3 @@ _Content:_
 <p class="footnote">
 <a href="https://www.dropbox.com/request/IC6f7NYq0gjmvIMxKaD9">pigeon hole</a>
 </p>
-
-<figure>
-  <a href="{{ "/assets/img/1000003046.jpg" | relative_url }}">
-    <img src="{{ "/assets/img/lusee-plaque.jpg" | relative_url }}"
-         alt="Gold team plaque bolted to the LuSEE-Night flight instrument, listing the names of the people who built it"
-         width="1400" height="1054" loading="lazy">
-  </a>
-  <figcaption>
-    The team plaque on the LuSEE-Night flight instrument &mdash; the closest
-    most of us will get to the far side of the Moon. Click for the full-size
-    version if you want to read the names.
-  </figcaption>
-</figure>
