@@ -4,9 +4,13 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
 
 {% seo %}
+    <link rel="icon" href="{{ "/assets/img/favicon.ico" | relative_url }}" sizes="any">
+    <link rel="apple-touch-icon" href="{{ "/assets/img/self.jpg" | relative_url }}">
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+    <link rel="stylesheet" href="{{ "/assets/css/custom.css?v=" | append: site.github.build_revision | relative_url }}">
     <!--[if lt IE 9]>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
     <![endif]-->
@@ -16,20 +20,35 @@
     <div class="wrapper">
       <header>
         <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
-	<h2>(史樂山 安澤,<br>안제 슬로사,<br>Анже Слосар)</h2>
-	
+        <h2>(史樂山 安澤,<br>안제 슬로사,<br>Анже Слосар)</h2>
+
         {% if site.logo %}
-          <img src="{{site.logo | relative_url}}" alt="Logo" />
+          <img src="{{ site.logo | relative_url }}" alt="Anže Slosar" width="600" height="691">
         {% endif %}
-	  <br>
       </header>
+
       <section>
 
       {{ content }}
 
+      <figure>
+        <a href="{{ "/assets/img/1000003046.jpg" | relative_url }}">
+          <img src="{{ "/assets/img/lusee-plaque.jpg" | relative_url }}"
+               alt="Gold team plaque bolted to the LuSEE-Night flight instrument, listing the names of the people who built it"
+               width="1400" height="1054" loading="lazy">
+        </a>
+        <figcaption>
+          The team plaque on the LuSEE-Night flight instrument &mdash; the closest
+          most of us will get to the far side of the Moon. Click for the full-size
+          version if you want to read the names.
+        </figcaption>
+      </figure>
+
       </section>
-	  <img src="assets/img/1000003046.jpg" alt="LuSEE-Night" width="200%" />
-    <p><small>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
+
+      <footer>
+        <p><small>Hosted on GitHub Pages &mdash; theme by <a href="https://github.com/orderedlist">orderedlist</a>, meddled with by hand.</small></p>
+      </footer>
     </div>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
   </body>

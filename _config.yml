@@ -1,10 +1,18 @@
 title: Anže Slosar
 logo: /assets/img/self.jpg
-description: Anže Slosar's home page
-google_analytics: 
+description: Cosmologist at Brookhaven National Laboratory; Science Lead for the LuSEE-Night radio telescope on the far side of the Moon.
+lang: en-US
+google_analytics:
 show_downloads: false
 markdown: GFM
 theme: jekyll-theme-minimal
 
-gems:
+plugins:
   - jekyll-mentions
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

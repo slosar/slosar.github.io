@@ -1,0 +1,259 @@
+/* A thin hand-rolled layer over jekyll-theme-minimal.
+   Deliberately modest: warmer paper, a bookish heading face, one accent
+   colour, and a dark mode. Nothing here should look like a landing page. */
+
+:root {
+  --paper:      #fbf9f4;
+  --ink:        #3d3a35;
+  --ink-strong: #24211d;
+  --ink-soft:   #7a746b;
+  --rule:       #e2dbcd;
+  --link:       #2b6ea8;
+  --link-hover: #1a4c78;
+  --accent:     #b8892b;
+  --card:       #fffdf8;
+  --shadow:     #ece5d6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper:      #171614;
+    --ink:        #c9c3b8;
+    --ink-strong: #ebe6dc;
+    --ink-soft:   #8b8479;
+    --rule:       #35322c;
+    --link:       #7ab3e0;
+    --link-hover: #a8cdec;
+    --accent:     #d3a64a;
+    --card:       #1e1c19;
+    --shadow:     #100f0e;
+  }
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  color: var(--ink-strong);
+  font-weight: normal;
+}
+
+strong { color: var(--ink-strong); }
+
+/* --- links ------------------------------------------------------------ */
+
+a {
+  color: var(--link);
+  border-bottom: 1px solid transparent;
+}
+
+/* The theme bolds links on hover, which makes the text jump. Underline
+   instead. */
+a:hover, a:focus {
+  color: var(--link-hover);
+  font-weight: inherit;
+  border-bottom-color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* --- masthead --------------------------------------------------------- */
+
+header h1 {
+  font-size: 32px;
+  line-height: 1.15;
+  margin: 0 0 6px;
+  letter-spacing: -0.01em;
+}
+
+header h1 a,
+header h1 a:hover {
+  color: var(--ink-strong);
+  border-bottom: none;
+}
+
+header h2 {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin: 0 0 18px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--accent);
+}
+
+/* Portrait: a snapshot pinned to the page, not a UI avatar. Sits very
+   slightly off-square on purpose. */
+header img {
+  display: block;
+  width: 100%;
+  max-width: 270px;
+  height: auto;
+  padding: 6px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  box-shadow: 3px 4px 0 var(--shadow);
+  transform: rotate(-0.6deg);
+}
+
+/* --- body copy -------------------------------------------------------- */
+
+section {
+  width: 520px;
+  padding-bottom: 40px;
+}
+
+section > p:first-child {
+  font-size: 17px;
+}
+
+section ul {
+  padding-left: 1.15em;
+}
+
+section li { margin-bottom: 4px; }
+
+/* "Contact:" / "Content:" act as headings; the source marks them italic. */
+section > p > em {
+  font-style: normal;
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+/* The abandoned pledge: struck out and stepped back, not shouted. */
+del {
+  color: var(--ink-soft);
+  text-decoration-color: currentColor;
+}
+
+del a { color: var(--ink-soft); }
+del a:hover { color: var(--ink); }
+del em { color: inherit; }
+
+hr {
+  background: var(--rule);
+  margin: 28px 0;
+}
+
+.footnote {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+/* --- figure ----------------------------------------------------------- */
+
+figure {
+  margin: 32px 0 0;
+}
+
+figure a {
+  display: block;
+  padding: 7px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  box-shadow: 4px 5px 0 var(--shadow);
+  transform: rotate(0.4deg);
+}
+
+figure a:hover { border-bottom-color: var(--rule); }
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+figcaption {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+/* --- colophon --------------------------------------------------------- */
+
+/* The theme pins <footer> to the bottom of the left column, where it can
+   collide with the portrait. Put it back in the flow, under everything. */
+footer {
+  position: static;
+  float: none;
+  width: auto;
+  clear: both;
+  bottom: auto;
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-soft);
+}
+
+footer small { font-size: 12px; }
+footer a { color: var(--ink-soft); }
+footer a:hover { color: var(--ink); }
+
+/* --- elements the theme hard-codes light colours for --------------------
+   Nothing on this page uses them yet, but a future page might. */
+
+@media (prefers-color-scheme: dark) {
+  code, pre, dt, th { color: var(--ink-strong); }
+
+  pre {
+    background: var(--card);
+    border-color: var(--rule);
+  }
+
+  blockquote { border-left-color: var(--rule); }
+  th, td { border-bottom-color: var(--rule); }
+
+  kbd {
+    background-color: var(--card);
+    border-color: var(--rule);
+    border-bottom-color: var(--rule);
+    box-shadow: inset 0 -1px 0 var(--rule);
+    color: var(--ink);
+  }
+}
+
+/* --- narrow screens --------------------------------------------------- */
+
+@media print, screen and (max-width: 960px) {
+  /* Single column here: cap the measure so lines stay readable. */
+  section {
+    width: auto;
+    max-width: 40em;
+    border-color: var(--rule);
+  }
+
+  /* The theme reserves room here for a downloads box we do not have. */
+  header {
+    padding-right: 0;
+  }
+}
+
+@media print, screen and (max-width: 720px) {
+  header img {
+    width: 150px;
+  }
+}
+
+@media print, screen and (max-width: 480px) {
+  body { padding: 22px; }
+  header h1 { font-size: 26px; }
+  figure a, header img { transform: none; }
+}
+
+@media print {
+  body { background: #fff; color: #000; }
+  a { border-bottom: none; }
+  figure a { box-shadow: none; transform: none; }
+}
