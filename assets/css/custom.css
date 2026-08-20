@@ -32,10 +32,17 @@
   }
 }
 
+/* The fluid scale lives on the root so every rem below tracks it: 16px up
+   to about 1440px wide, easing to 21px on a large monitor, which is both
+   further from your eyes and about to be given a much wider page. */
+html {
+  font-size: clamp(16px, 0.35vw + 11px, 21px);
+}
+
 body {
   background-color: var(--paper);
   color: var(--ink);
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.65;
   -webkit-text-size-adjust: 100%;
 }
@@ -72,7 +79,7 @@ a:focus-visible {
 
 /* The rule sits under the name itself, with the transliterations below it. */
 header h1 {
-  font-size: 32px;
+  font-size: 2rem;
   line-height: 1.15;
   letter-spacing: -0.01em;
   margin: 0 0 0.35em;
@@ -87,7 +94,7 @@ header h1 a:hover {
 }
 
 header h2 {
-  font-size: 16px;
+  font-size: 1rem;
   font-style: italic;
   line-height: 1.5;
   color: var(--ink-soft);
@@ -107,7 +114,7 @@ header {
 header > img {
   display: block;
   width: 100%;
-  max-width: 270px;
+  max-width: 460px;
   height: auto;
   padding: 6px;
   background: var(--card);
@@ -124,7 +131,7 @@ section {
 }
 
 section > p:first-child {
-  font-size: 17px;
+  font-size: 1.06rem;
 }
 
 section ul {
@@ -137,7 +144,7 @@ section li { margin-bottom: 4px; }
 section > p > em {
   font-style: normal;
   font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
-  font-size: 13px;
+  font-size: 0.8rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -159,7 +166,7 @@ hr {
 }
 
 .footnote {
-  font-size: 13px;
+  font-size: 0.8rem;
   color: var(--ink-soft);
 }
 
@@ -167,7 +174,7 @@ hr {
 
 header figure {
   width: 100%;
-  max-width: 270px;
+  max-width: 460px;
   margin: 22px 0 0;
 }
 
@@ -190,7 +197,7 @@ header figure img {
 
 header figcaption {
   margin-top: 12px;
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.45;
   color: var(--ink-soft);
 }
@@ -211,7 +218,7 @@ footer {
   color: var(--ink-soft);
 }
 
-footer small { font-size: 12px; }
+footer small { font-size: 0.75rem; }
 footer a { color: var(--ink-soft); }
 footer a:hover { color: var(--ink); }
 
@@ -219,14 +226,14 @@ footer a:hover { color: var(--ink); }
 
 .crumb {
   margin-bottom: 18px;
-  font-size: 13px;
+  font-size: 0.8rem;
 }
 
 .crumb a { color: var(--ink-soft); }
 .crumb a:hover { color: var(--ink); }
 
 .page-title {
-  font-size: 26px;
+  font-size: 1.6rem;
   margin-bottom: 18px;
 }
 
@@ -240,7 +247,7 @@ footer a:hover { color: var(--ink); }
 
 .anni-form label {
   font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
-  font-size: 13px;
+  font-size: 0.8rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -263,11 +270,11 @@ footer a:hover { color: var(--ink); }
 
 .anni-error {
   color: var(--accent);
-  font-size: 14px;
+  font-size: 0.88rem;
 }
 
 table.anni {
-  font-size: 15px;
+  font-size: 0.94rem;
   margin-bottom: 24px;
 }
 
@@ -278,7 +285,7 @@ table.anni th, table.anni td {
 
 table.anni thead th {
   font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: normal;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -333,6 +340,43 @@ table.anni td:last-child {
   }
 }
 
+/* --- wide screens ------------------------------------------------------ */
+
+/* The theme nails the page to 860px however big the display is, which on a
+   large monitor leaves a thin ribbon of content adrift in the background.
+   Take half the viewport instead. The text column is capped at a readable
+   measure and the left column absorbs whatever is left over, so the extra
+   width goes into the photos rather than into 120-character lines. */
+@media screen and (min-width: 961px) {
+  .wrapper {
+    display: grid;
+    /* Text capped at a readable measure; the left column takes the rest,
+       which is why the extra width becomes bigger photographs rather than
+       ninety-character lines. Capped at 1280px because past that the left
+       column has nothing useful left to do with the space. */
+    grid-template-columns: minmax(250px, 1fr) minmax(0, 36em);
+    column-gap: 48px;
+    width: clamp(860px, 50vw, 1280px);
+    margin: 0 auto;
+  }
+
+  header {
+    grid-column: 1;
+    float: none;
+    width: auto;
+  }
+
+  section {
+    grid-column: 2;
+    float: none;
+    width: auto;
+  }
+
+  footer {
+    grid-column: 1 / -1;
+  }
+}
+
 /* --- narrow screens --------------------------------------------------- */
 
 @media print, screen and (max-width: 960px) {
@@ -373,11 +417,11 @@ table.anni td:last-child {
 
 @media print, screen and (max-width: 480px) {
   body { padding: 22px; }
-  header h1 { font-size: 26px; }
+  header h1 { font-size: 1.6rem; }
   header > img { width: 110px; }
-  .page-title { font-size: 22px; }
+  .page-title { font-size: 1.4rem; }
 
-  table.anni { font-size: 13px; }
+  table.anni { font-size: 0.82rem; }
   table.anni th, table.anni td { padding-right: 8px; }
   .anni-form { padding: 12px; }
   header figure a, header > img { transform: none; }
