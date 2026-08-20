@@ -3,10 +3,10 @@ layout: default
 plaque: true
 ---
 
-I lead my futile existence as a scientist and a bureaucrat. As a scientist, I work on data and theory related to surveys of the large scale structure of the universe. I am currently the Science Lead for the [LuSEE-Night](https://www.eurekalert.org/news-releases/982134) experiment, a NASA-DOE collaboration to send a radio telescope pathfinder to the far side of the Moon. The instrument is expected to fly on Firefly's [Blue Ghost 2](https://fireflyspace.com/missions/blue-ghost-mission-2/) mission, currently scheduled to launch no earlier than late 2026. On the more mainstream side, I am also involved in the [LSST DESC](https://lsstdesc.org/). As a bureaucrat, I am the group leader of the Cosmology and Astrophysics Group at the [Brookhaven National Laboratory](https://www.cosmo.bnl.gov/), a [Department of Energy laboratory](https://www.energy.gov/). Before coming here, I was working at [Berkeley](https://bccp.lbl.gov/), [Oxford](https://www.physics.ox.ac.uk/research/subdepartment/astrophysics), [Ljubljana](https://www.fmf.uni-lj.si/en/) and [Cambridge](https://www.mrao.cam.ac.uk/).
+I lead my futile existence as a scientist and a bureaucrat. As a scientist, I work on data and theory related to surveys of the large scale structure of the universe. I am currently the Science Lead for the [LuSEE-Night](https://www.eurekalert.org/news-releases/982134) experiment, a NASA-DOE collaboration to send a radio telescope pathfinder to the far side of the Moon. The instrument is built and delivered; it will fly on Firefly's [Blue Ghost 2](https://fireflyspace.com/missions/blue-ghost-mission-2/) mission, currently scheduled to launch late 2026. On the more mainstream side, I am also involved in the [LSST DESC](https://lsstdesc.org/). As a bureaucrat, I am the group leader of the Cosmology and Astrophysics Group at the [Brookhaven National Laboratory](https://www.cosmo.bnl.gov/), a [Department of Energy laboratory](https://www.energy.gov/). Before coming here, I was working at [Berkeley](https://bccp.lbl.gov/), [Oxford](https://www.physics.ox.ac.uk/research/subdepartment/astrophysics), [Ljubljana](https://www.fmf.uni-lj.si/en/) and [Cambridge](https://www.mrao.cam.ac.uk/).
 
-~~Pledge against forced-birthing: I do not _i)_ travel professionally to; _ii)_ submit papers or referee for journals based in; _iii)_ write reference letters addressed to institutions in the following US states (marked as "Eliminated" by [Planned Parenthood](https://www.plannedparenthoodaction.org/abortion-access-tool/)): ID, WY, SD, MO, AR, LA, OK, TX, MS, AL, TN, KY, WV. Exception for diversity and equity work or for strong personal reasons of others.~~
-The pledge became unsustainable since I'm often required to visit Firefly, which is based in the forced-birthing loving Texas. Life sucks.
+Stop forced birthing: support [Planned Parenthood](https://www.plannedparenthoodaction.org/abortion-access-tool/).
+
 
 _Contact:_
 
@@ -21,13 +21,10 @@ _Content:_
 * [Music I listen to](https://www.last.fm/user/slosar/library)
 * [Music I play with](https://musescore.com/user/54207456)
 * [Git I git to](https://github.com/slosar)
-* [Sloni letijo. Zares!](sloni/)\* &mdash; the Flash game, resurrected
-* [My wife's website](https://www.bovcon.com/) ([substack](https://bovcon.substack.com))
-* [Anniversary calculator](anni.html)
+* [Sloni letijo. Zares!](sloni/)\* &mdash; the Flash game I wrote many years ago as a response to a political scandal in Slovenia, resurrected using <a href="https://ruffle.rs/">Ruffle</a>,
+* [My wife's website](https://www.bovcon.com/) 
+* [Anniversary calculator](anni.html) 
 
-<p class="footnote">
-* Flash is defunct; the game is not. It runs on <a href="https://ruffle.rs/">Ruffle</a>, which emulates Flash in WebAssembly. No plugin, and no need to convert that .fla after all.
-</p>
 
 <p class="footnote">
 <a href="https://www.dropbox.com/request/IC6f7NYq0gjmvIMxKaD9">pigeon hole</a>
