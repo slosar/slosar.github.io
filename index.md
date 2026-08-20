@@ -25,7 +25,7 @@ _Content:_
 * [Anniversary calculator](anni.html)
 
 <p class="footnote">
-* Flash game is defunct because Flash is defunct. Can you help me convert .fla into .swf?
+* Flash game is defunct because Flash is defunct. You can <a href="https://web.archive.org/web/*/http://www.slosar.com/sloni">browse what the archive kept</a>, or help me convert .fla into .swf?
 </p>
 
 <p class="footnote">
