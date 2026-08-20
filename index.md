@@ -21,9 +21,9 @@ _Content:_
 * [Music I listen to](https://www.last.fm/user/slosar/library)
 * [Music I play with](https://musescore.com/user/54207456)
 * [Git I git to](https://github.com/slosar)
-* [Sloni letijo. Zares!](sloni/)\* &mdash; the Flash game I wrote many years ago as a response to a political scandal in Slovenia, resurrected using <a href="https://ruffle.rs/">Ruffle</a>,
-* [My wife's website](https://www.bovcon.com/) 
-* [Anniversary calculator](anni.html) 
+* [Sloni letijo. Zares!](sloni/) &mdash; the Flash game I wrote many years ago as a response to a political scandal in Slovenia, resurrected using <a href="https://ruffle.rs/">Ruffle</a>
+* [My wife's website](https://www.bovcon.com/)
+* [Anniversary calculator](anni.html)
 
 
 <p class="footnote">
