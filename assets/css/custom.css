@@ -201,6 +201,101 @@ footer small { font-size: 12px; }
 footer a { color: var(--ink-soft); }
 footer a:hover { color: var(--ink); }
 
+/* --- anniversary calculator ------------------------------------------- */
+
+.crumb {
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.crumb a { color: var(--ink-soft); }
+.crumb a:hover { color: var(--ink); }
+
+.page-title {
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+.anni-form {
+  margin: 24px 0;
+  padding: 14px 16px;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  box-shadow: 3px 4px 0 var(--shadow);
+}
+
+.anni-form label {
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-right: 10px;
+}
+
+.anni-form input {
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding: 4px 6px;
+}
+
+.anni-form input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.anni-error {
+  color: var(--accent);
+  font-size: 14px;
+}
+
+table.anni {
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+table.anni th, table.anni td {
+  border-bottom-color: var(--rule);
+  padding: 5px 12px 5px 0;
+}
+
+table.anni thead th {
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-size: 12px;
+  font-weight: normal;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+table.anni tbody th {
+  font-weight: normal;
+  color: var(--ink);
+}
+
+/* A date is one thing; never break it over two lines. */
+table.anni td:first-of-type { white-space: nowrap; }
+
+table.anni td:last-child {
+  text-align: right;
+  padding-right: 0;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Milestones already gone by fade back; the one you are living in does not. */
+.anni-past th, .anni-past td { color: var(--ink-soft); }
+
+.anni-now th, .anni-now td {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.anni-now th::after { content: " \2190"; }
+
 /* --- elements the theme hard-codes light colours for --------------------
    Nothing on this page uses them yet, but a future page might. */
 
@@ -249,6 +344,11 @@ footer a:hover { color: var(--ink); }
 @media print, screen and (max-width: 480px) {
   body { padding: 22px; }
   header h1 { font-size: 26px; }
+  .page-title { font-size: 22px; }
+
+  table.anni { font-size: 13px; }
+  table.anni th, table.anni td { padding-right: 8px; }
+  .anni-form { padding: 12px; }
   figure a, header img { transform: none; }
 }
 

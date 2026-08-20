@@ -22,7 +22,7 @@ _Content:_
 * [Git I git to](https://github.com/slosar)
 * [Flash game](https://www.slosar.com/sloni)\*
 * [My wife's website](https://www.bovcon.com/) ([substack](https://bovcon.substack.com))
-* [Anniversary calculator](https://slosar.com/cgi-bin/anni.py)
+* [Anniversary calculator](anni.html)
 
 <p class="footnote">
 * Flash game is defunct because Flash is defunct. Can you help me convert .fla into .swf?
@@ -31,3 +31,16 @@ _Content:_
 <p class="footnote">
 <a href="https://www.dropbox.com/request/IC6f7NYq0gjmvIMxKaD9">pigeon hole</a>
 </p>
+
+<figure>
+  <a href="{{ "/assets/img/1000003046.jpg" | relative_url }}">
+    <img src="{{ "/assets/img/lusee-plaque.jpg" | relative_url }}"
+         alt="Gold team plaque bolted to the LuSEE-Night flight instrument, listing the names of the people who built it"
+         width="1400" height="1054" loading="lazy">
+  </a>
+  <figcaption>
+    The team plaque on the LuSEE-Night flight instrument &mdash; the closest
+    most of us will get to the far side of the Moon. Click for the full-size
+    version if you want to read the names.
+  </figcaption>
+</figure>
