@@ -340,6 +340,82 @@ table.anni td:last-child {
   }
 }
 
+/* --- the game page ------------------------------------------------------
+   Its own dark, full-bleed frame: the two-column grid has nowhere sensible
+   to put an 800x600 stage. */
+
+body.game {
+  background: #0e0d0c;
+  color: #b3ada2;
+  /* The theme never resets the UA's 8px body margin. Harmless elsewhere,
+     but here it stacks on min-height:100vh and forces a 16px scroll. */
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.game-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  align-items: baseline;
+  padding: 14px 20px;
+  border-bottom: 2px solid var(--rule-red);
+  font-size: 0.8rem;
+}
+
+.game-bar a {
+  color: #b3ada2;
+  border-bottom: 1px solid transparent;
+}
+
+.game-bar a:hover {
+  color: #ebe6dc;
+  border-bottom-color: var(--rule-red);
+}
+
+.game-bar span {
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-style: italic;
+  color: #7d776d;
+}
+
+.game-stage {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* The slot needs a definite width, otherwise the player's own 100% resolves
+   against nothing and Ruffle renders into a zero-sized box. */
+#game-slot {
+  /* Ruffle renders vectors, so the game scales cleanly. Grow it to fill the
+     window, bounded by the viewport height so the stage never needs
+     scrolling, and by 1200px so it stops before it gets silly. */
+  width: min(100%, calc((100vh - 12rem) * 4 / 3), 1200px);
+}
+
+.game-stage ruffle-player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+}
+
+.game-note {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 20px 28px;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #6f695f;
+  text-align: center;
+}
+
 /* --- wide screens ------------------------------------------------------ */
 
 /* The theme nails the page to 860px however big the display is, which on a

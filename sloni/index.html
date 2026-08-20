@@ -1,0 +1,27 @@
+---
+layout: game
+lang: sl
+title: Sloni letijo. Zares!
+description: A Flash game from the early 2000s, running again in the browser through Ruffle. Click the elephant.
+note: Originally Flash. It now runs on Ruffle, which emulates Flash in WebAssembly — no plugin, and nothing to install. Roughly 13 MB has to download before it starts, so give it a moment.
+---
+
+<div class="game-stage">
+  <div id="game-slot"></div>
+</div>
+
+{% raw %}
+<script src="ruffle.js"></script>
+<script>
+  window.addEventListener("load", function () {
+    var slot = document.getElementById("game-slot");
+    if (!window.RufflePlayer) {
+      slot.textContent = "Ruffle did not load, so the elephant stays grounded.";
+      return;
+    }
+    var player = window.RufflePlayer.newest().createPlayer();
+    slot.appendChild(player);
+    player.load("mygame5.swf");
+  });
+</script>
+{% endraw %}

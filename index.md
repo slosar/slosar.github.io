@@ -21,12 +21,12 @@ _Content:_
 * [Music I listen to](https://www.last.fm/user/slosar/library)
 * [Music I play with](https://musescore.com/user/54207456)
 * [Git I git to](https://github.com/slosar)
-* [Flash game](https://www.slosar.com/sloni)\*
+* [Sloni letijo. Zares!](sloni/)\* &mdash; the Flash game, resurrected
 * [My wife's website](https://www.bovcon.com/) ([substack](https://bovcon.substack.com))
 * [Anniversary calculator](anni.html)
 
 <p class="footnote">
-* Flash game is defunct because Flash is defunct. You can <a href="https://web.archive.org/web/*/http://www.slosar.com/sloni">browse what the archive kept</a>, or help me convert .fla into .swf?
+* Flash is defunct; the game is not. It runs on <a href="https://ruffle.rs/">Ruffle</a>, which emulates Flash in WebAssembly. No plugin, and no need to convert that .fla after all.
 </p>
 
 <p class="footnote">
